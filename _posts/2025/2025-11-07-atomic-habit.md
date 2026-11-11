@@ -8,7 +8,7 @@ tags:
   - life_design
 author: blackbzy
 update_date: 2026-06-02
-pin: true
+pin: false
 toc: true
 comments: true
 image:

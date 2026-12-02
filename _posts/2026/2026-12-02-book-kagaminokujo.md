@@ -12,7 +12,7 @@ pin: false
 toc: true
 comments: true
 image:
-  path: 2026/book-kagaminokujo/book-kagaminokujo01.jpg)
+  path: 2026/book-kagaminokujo/book-kagaminokujo01.jpg
   alt: こころじゃんどおおかみさま
 ---
 

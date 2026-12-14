@@ -17,7 +17,7 @@ image:
   alt: logo
 ---
 
-> 基础概念和tips
+> 基础概念和复盘
 {: .prompt-info }
 
 [java官方文档](https://docs.oracle.com/en/java/javase/26/docs/api/index.html)

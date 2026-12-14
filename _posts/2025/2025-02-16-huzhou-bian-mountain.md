@@ -43,7 +43,7 @@ image:
 ![img](2025/huzhou-bian-mountain/huzhou-bian-mountain04.jpg)
 ![img](2025/huzhou-bian-mountain/huzhou-bian-mountain05.jpg)
 
-## tips：
+## 复盘：
 - 强度和速度也是成正相关的，3星的线路，5星的体感，果然平时腿部肌肉和强度跑练的少了
 
 ---

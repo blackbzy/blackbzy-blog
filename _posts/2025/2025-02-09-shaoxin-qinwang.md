@@ -50,7 +50,7 @@ image:
 ![img](2025/shaoxin-qinwang/shaoxin-qinwang06.jpg)
 ![img](2025/shaoxin-qinwang/shaoxin-qinwang07.jpg)
 
-## tips
+## 复盘
 需要加强肩部和臀部的力量了呀
 
 ---

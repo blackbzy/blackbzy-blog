@@ -1,7 +1,7 @@
 ---
 title: 百丈岭-重装初体验
 description: 意外是户外不得不品的一环
-date:
+date: 2026-12-13
 categories:
   - backpacking
   - china
